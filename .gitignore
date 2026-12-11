@@ -1,0 +1,29 @@
+# 运行产物
+*.xlsx
+*.xls
+*.db
+*.db-wal
+*.db-shm
+*.log
+runtime.log
+error.log
+last_run.json
+ConfigRightCity.json
+ConfigMultiPageCity.json
+received.jsonl
+raw/
+
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.openidea/
+.DS_Store
+Thumbs.db
+~$*

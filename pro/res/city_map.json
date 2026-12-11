@@ -1,0 +1,2686 @@
+{
+  "金华": {
+    "url": "https://jh.58.com/ershoufang/",
+    "province": ""
+  },
+  "武义县": {
+    "url": "https://wuyix.58.com/ershoufang/",
+    "province": ""
+  },
+  "义乌": {
+    "url": "https://yiwu.58.com/ershoufang/",
+    "province": ""
+  },
+  "永康": {
+    "url": "https://yongkang.58.com/ershoufang/",
+    "province": ""
+  },
+  "东阳": {
+    "url": "https://dongyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "诸暨": {
+    "url": "https://zhuji.58.com/ershoufang/",
+    "province": ""
+  },
+  "杭州": {
+    "url": "https://hz.58.com/ershoufang/",
+    "province": ""
+  },
+  "衢州": {
+    "url": "https://quzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "北京": {
+    "url": "https://bj.58.com/ershoufang/",
+    "province": ""
+  },
+  "上海": {
+    "url": "https://sh.58.com/ershoufang/",
+    "province": ""
+  },
+  "广州": {
+    "url": "https://gz.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "深圳": {
+    "url": "https://sz.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "成都": {
+    "url": "https://cd.58.com/ershoufang/",
+    "province": ""
+  },
+  "南京": {
+    "url": "https://nj.58.com/ershoufang/",
+    "province": ""
+  },
+  "天津": {
+    "url": "https://tj.58.com/ershoufang/",
+    "province": ""
+  },
+  "武汉": {
+    "url": "https://wh.58.com/ershoufang/",
+    "province": ""
+  },
+  "重庆": {
+    "url": "https://cq.58.com/ershoufang/",
+    "province": ""
+  },
+  "合肥": {
+    "url": "https://hf.58.com/ershoufang/",
+    "province": ""
+  },
+  "芜湖": {
+    "url": "https://wuhu.58.com/ershoufang/",
+    "province": ""
+  },
+  "蚌埠": {
+    "url": "https://bengbu.58.com/ershoufang/",
+    "province": ""
+  },
+  "阜阳": {
+    "url": "https://fy.58.com/ershoufang/",
+    "province": ""
+  },
+  "淮南": {
+    "url": "https://hn.58.com/ershoufang/",
+    "province": ""
+  },
+  "安庆": {
+    "url": "https://anqing.58.com/ershoufang/",
+    "province": ""
+  },
+  "宿州": {
+    "url": "https://suzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "六安": {
+    "url": "https://la.58.com/ershoufang/",
+    "province": ""
+  },
+  "淮北": {
+    "url": "https://huaibei.58.com/ershoufang/",
+    "province": ""
+  },
+  "滁州": {
+    "url": "https://chuzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "马鞍山": {
+    "url": "https://mas.58.com/ershoufang/",
+    "province": ""
+  },
+  "铜陵": {
+    "url": "https://tongling.58.com/ershoufang/",
+    "province": ""
+  },
+  "宣城": {
+    "url": "https://xuancheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "亳州": {
+    "url": "https://bozhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "黄山": {
+    "url": "https://huangshan.58.com/ershoufang/",
+    "province": ""
+  },
+  "池州": {
+    "url": "https://chizhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "巢湖": {
+    "url": "https://ch.58.com/ershoufang/",
+    "province": ""
+  },
+  "和县": {
+    "url": "https://hexian.58.com/ershoufang/",
+    "province": ""
+  },
+  "霍邱": {
+    "url": "https://hq.58.com/ershoufang/",
+    "province": ""
+  },
+  "桐城": {
+    "url": "https://tongcheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "宁国": {
+    "url": "https://ningguo.58.com/ershoufang/",
+    "province": ""
+  },
+  "天长": {
+    "url": "https://tianchang.58.com/ershoufang/",
+    "province": ""
+  },
+  "东至": {
+    "url": "https://dongzhi.58.com/ershoufang/",
+    "province": ""
+  },
+  "无为": {
+    "url": "https://wuweixian.58.com/ershoufang/",
+    "province": ""
+  },
+  "福州": {
+    "url": "https://fz.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "厦门": {
+    "url": "https://xm.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "泉州": {
+    "url": "https://qz.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "莆田": {
+    "url": "https://pt.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "漳州": {
+    "url": "https://zhangzhou.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "宁德": {
+    "url": "https://nd.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "三明": {
+    "url": "https://sm.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "南平": {
+    "url": "https://np.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "龙岩": {
+    "url": "https://ly.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "武夷山": {
+    "url": "https://wuyishan.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "石狮": {
+    "url": "https://shishi.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "晋江": {
+    "url": "https://jinjiangshi.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "南安": {
+    "url": "https://nananshi.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "龙海": {
+    "url": "https://longhai.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "上杭": {
+    "url": "https://shanghangxian.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "福安": {
+    "url": "https://fuanshi.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "福鼎": {
+    "url": "https://fudingshi.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "安溪": {
+    "url": "https://anxixian.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "永春": {
+    "url": "https://yongchunxian.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "永安": {
+    "url": "https://yongan.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "漳浦": {
+    "url": "https://zhangpu.58.com/ershoufang/",
+    "province": "福建省"
+  },
+  "东莞": {
+    "url": "https://dg.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "佛山": {
+    "url": "https://fs.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "中山": {
+    "url": "https://zs.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "珠海": {
+    "url": "https://zh.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "惠州": {
+    "url": "https://huizhou.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "江门": {
+    "url": "https://jm.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "汕头": {
+    "url": "https://st.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "湛江": {
+    "url": "https://zhanjiang.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "肇庆": {
+    "url": "https://zq.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "茂名": {
+    "url": "https://mm.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "揭阳": {
+    "url": "https://jy.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "梅州": {
+    "url": "https://mz.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "清远": {
+    "url": "https://qingyuan.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "阳江": {
+    "url": "https://yj.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "韶关": {
+    "url": "https://sg.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "河源": {
+    "url": "https://heyuan.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "云浮": {
+    "url": "https://yf.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "汕尾": {
+    "url": "https://sw.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "潮州": {
+    "url": "https://chaozhou.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "台山": {
+    "url": "https://taishan.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "阳春": {
+    "url": "https://yangchun.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "顺德": {
+    "url": "https://sd.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "惠东": {
+    "url": "https://huidong.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "博罗": {
+    "url": "https://boluo.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "海丰": {
+    "url": "https://haifengxian.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "开平": {
+    "url": "https://kaipingshi.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "陆丰": {
+    "url": "https://lufengshi.58.com/ershoufang/",
+    "province": "广东省"
+  },
+  "南宁": {
+    "url": "https://nn.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "柳州": {
+    "url": "https://liuzhou.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "桂林": {
+    "url": "https://gl.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "玉林": {
+    "url": "https://yulin.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "梧州": {
+    "url": "https://wuzhou.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "北海": {
+    "url": "https://bh.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "贵港": {
+    "url": "https://gg.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "钦州": {
+    "url": "https://qinzhou.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "百色": {
+    "url": "https://baise.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "河池": {
+    "url": "https://hc.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "来宾": {
+    "url": "https://lb.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "贺州": {
+    "url": "https://hezhou.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "防城港": {
+    "url": "https://fcg.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "崇左": {
+    "url": "https://chongzuo.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "桂平": {
+    "url": "https://guipingqu.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "北流": {
+    "url": "https://beiliushi.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "博白": {
+    "url": "https://bobaixian.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "岑溪": {
+    "url": "https://cenxi.58.com/ershoufang/",
+    "province": "广西省"
+  },
+  "贵阳": {
+    "url": "https://gy.58.com/ershoufang/",
+    "province": ""
+  },
+  "遵义": {
+    "url": "https://zunyi.58.com/ershoufang/",
+    "province": ""
+  },
+  "黔东南": {
+    "url": "https://qdn.58.com/ershoufang/",
+    "province": ""
+  },
+  "黔南": {
+    "url": "https://qn.58.com/ershoufang/",
+    "province": ""
+  },
+  "六盘水": {
+    "url": "https://lps.58.com/ershoufang/",
+    "province": ""
+  },
+  "毕节": {
+    "url": "https://bijie.58.com/ershoufang/",
+    "province": ""
+  },
+  "铜仁": {
+    "url": "https://tr.58.com/ershoufang/",
+    "province": ""
+  },
+  "安顺": {
+    "url": "https://anshun.58.com/ershoufang/",
+    "province": ""
+  },
+  "黔西南": {
+    "url": "https://qxn.58.com/ershoufang/",
+    "province": ""
+  },
+  "仁怀": {
+    "url": "https://renhuaishi.58.com/ershoufang/",
+    "province": ""
+  },
+  "清镇": {
+    "url": "https://qingzhen.58.com/ershoufang/",
+    "province": ""
+  },
+  "兰州": {
+    "url": "https://lz.58.com/ershoufang/",
+    "province": ""
+  },
+  "天水": {
+    "url": "https://tianshui.58.com/ershoufang/",
+    "province": ""
+  },
+  "白银": {
+    "url": "https://by.58.com/ershoufang/",
+    "province": ""
+  },
+  "庆阳": {
+    "url": "https://qingyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "平凉": {
+    "url": "https://pl.58.com/ershoufang/",
+    "province": ""
+  },
+  "酒泉": {
+    "url": "https://jq.58.com/ershoufang/",
+    "province": ""
+  },
+  "张掖": {
+    "url": "https://zhangye.58.com/ershoufang/",
+    "province": ""
+  },
+  "武威": {
+    "url": "https://wuwei.58.com/ershoufang/",
+    "province": ""
+  },
+  "定西": {
+    "url": "https://dx.58.com/ershoufang/",
+    "province": ""
+  },
+  "金昌": {
+    "url": "https://jinchang.58.com/ershoufang/",
+    "province": ""
+  },
+  "陇南": {
+    "url": "https://ln.58.com/ershoufang/",
+    "province": ""
+  },
+  "临夏": {
+    "url": "https://linxia.58.com/ershoufang/",
+    "province": ""
+  },
+  "嘉峪关": {
+    "url": "https://jyg.58.com/ershoufang/",
+    "province": ""
+  },
+  "甘南": {
+    "url": "https://gn.58.com/ershoufang/",
+    "province": ""
+  },
+  "敦煌": {
+    "url": "https://dunhuang.58.com/ershoufang/",
+    "province": ""
+  },
+  "海口": {
+    "url": "https://haikou.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "三亚": {
+    "url": "https://sanya.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "五指山": {
+    "url": "https://wzs.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "三沙": {
+    "url": "https://sansha.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "琼海": {
+    "url": "https://qh.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "文昌": {
+    "url": "https://wenchang.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "万宁": {
+    "url": "https://wanning.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "屯昌": {
+    "url": "https://tunchang.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "琼中": {
+    "url": "https://qiongzhong.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "陵水": {
+    "url": "https://lingshui.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "东方": {
+    "url": "https://df.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "定安": {
+    "url": "https://da.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "澄迈": {
+    "url": "https://cm.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "保亭": {
+    "url": "https://baoting.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "白沙": {
+    "url": "https://baish.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "儋州": {
+    "url": "https://danzhou.58.com/ershoufang/",
+    "province": "海南省"
+  },
+  "郑州": {
+    "url": "https://zz.58.com/ershoufang/",
+    "province": ""
+  },
+  "洛阳": {
+    "url": "https://luoyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "新乡": {
+    "url": "https://xx.58.com/ershoufang/",
+    "province": ""
+  },
+  "南阳": {
+    "url": "https://ny.58.com/ershoufang/",
+    "province": ""
+  },
+  "许昌": {
+    "url": "https://xc.58.com/ershoufang/",
+    "province": ""
+  },
+  "平顶山": {
+    "url": "https://pds.58.com/ershoufang/",
+    "province": ""
+  },
+  "安阳": {
+    "url": "https://ay.58.com/ershoufang/",
+    "province": ""
+  },
+  "焦作": {
+    "url": "https://jiaozuo.58.com/ershoufang/",
+    "province": ""
+  },
+  "商丘": {
+    "url": "https://sq.58.com/ershoufang/",
+    "province": ""
+  },
+  "开封": {
+    "url": "https://kaifeng.58.com/ershoufang/",
+    "province": ""
+  },
+  "濮阳": {
+    "url": "https://puyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "周口": {
+    "url": "https://zk.58.com/ershoufang/",
+    "province": ""
+  },
+  "信阳": {
+    "url": "https://xy.58.com/ershoufang/",
+    "province": ""
+  },
+  "驻马店": {
+    "url": "https://zmd.58.com/ershoufang/",
+    "province": ""
+  },
+  "漯河": {
+    "url": "https://luohe.58.com/ershoufang/",
+    "province": ""
+  },
+  "三门峡": {
+    "url": "https://smx.58.com/ershoufang/",
+    "province": ""
+  },
+  "鹤壁": {
+    "url": "https://hb.58.com/ershoufang/",
+    "province": ""
+  },
+  "济源": {
+    "url": "https://jiyuan.58.com/ershoufang/",
+    "province": ""
+  },
+  "明港": {
+    "url": "https://mg.58.com/ershoufang/",
+    "province": ""
+  },
+  "鄢陵": {
+    "url": "https://yanling.58.com/ershoufang/",
+    "province": ""
+  },
+  "禹州": {
+    "url": "https://yuzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "长葛": {
+    "url": "https://changge.58.com/ershoufang/",
+    "province": ""
+  },
+  "灵宝": {
+    "url": "https://lingbaoshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "杞县": {
+    "url": "https://qixianqu.58.com/ershoufang/",
+    "province": ""
+  },
+  "汝州": {
+    "url": "https://ruzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "项城": {
+    "url": "https://xiangchengshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "偃师": {
+    "url": "https://yanshiqu.58.com/ershoufang/",
+    "province": ""
+  },
+  "长垣": {
+    "url": "https://changyuan.58.com/ershoufang/",
+    "province": ""
+  },
+  "滑县": {
+    "url": "https://huaxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "林州": {
+    "url": "https://linzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "沁阳": {
+    "url": "https://qinyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "孟州": {
+    "url": "https://mengzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "温县": {
+    "url": "https://wenxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "尉氏": {
+    "url": "https://weishixian.58.com/ershoufang/",
+    "province": ""
+  },
+  "兰考": {
+    "url": "https://lankaoxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "通许": {
+    "url": "https://tongxuxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "新安": {
+    "url": "https://lyxinan.58.com/ershoufang/",
+    "province": ""
+  },
+  "伊川": {
+    "url": "https://yichuan.58.com/ershoufang/",
+    "province": ""
+  },
+  "孟津": {
+    "url": "https://mengjinqu.58.com/ershoufang/",
+    "province": ""
+  },
+  "宜阳": {
+    "url": "https://lyyiyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "舞钢": {
+    "url": "https://wugang.58.com/ershoufang/",
+    "province": ""
+  },
+  "永城": {
+    "url": "https://yongcheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "睢县": {
+    "url": "https://suixian.58.com/ershoufang/",
+    "province": ""
+  },
+  "鹿邑": {
+    "url": "https://luyi.58.com/ershoufang/",
+    "province": ""
+  },
+  "渑池": {
+    "url": "https://yingchixian.58.com/ershoufang/",
+    "province": ""
+  },
+  "沈丘": {
+    "url": "https://shenqiu.58.com/ershoufang/",
+    "province": ""
+  },
+  "太康": {
+    "url": "https://taikang.58.com/ershoufang/",
+    "province": ""
+  },
+  "商水": {
+    "url": "https://shangshui.58.com/ershoufang/",
+    "province": ""
+  },
+  "淇县": {
+    "url": "https://qixianq.58.com/ershoufang/",
+    "province": ""
+  },
+  "浚县": {
+    "url": "https://junxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "范县": {
+    "url": "https://fanxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "固始": {
+    "url": "https://gushixian.58.com/ershoufang/",
+    "province": ""
+  },
+  "淮滨": {
+    "url": "https://huaibinxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "邓州": {
+    "url": "https://dengzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "新野": {
+    "url": "https://xinye.58.com/ershoufang/",
+    "province": ""
+  },
+  "哈尔滨": {
+    "url": "https://hrb.58.com/ershoufang/",
+    "province": ""
+  },
+  "大庆": {
+    "url": "https://dq.58.com/ershoufang/",
+    "province": ""
+  },
+  "齐齐哈尔": {
+    "url": "https://qqhr.58.com/ershoufang/",
+    "province": ""
+  },
+  "牡丹江": {
+    "url": "https://mdj.58.com/ershoufang/",
+    "province": ""
+  },
+  "绥化": {
+    "url": "https://suihua.58.com/ershoufang/",
+    "province": ""
+  },
+  "佳木斯": {
+    "url": "https://jms.58.com/ershoufang/",
+    "province": ""
+  },
+  "鸡西": {
+    "url": "https://jixi.58.com/ershoufang/",
+    "province": ""
+  },
+  "双鸭山": {
+    "url": "https://sys.58.com/ershoufang/",
+    "province": ""
+  },
+  "鹤岗": {
+    "url": "https://hegang.58.com/ershoufang/",
+    "province": ""
+  },
+  "黑河": {
+    "url": "https://heihe.58.com/ershoufang/",
+    "province": ""
+  },
+  "伊春": {
+    "url": "https://yich.58.com/ershoufang/",
+    "province": ""
+  },
+  "七台河": {
+    "url": "https://qth.58.com/ershoufang/",
+    "province": ""
+  },
+  "大兴安岭": {
+    "url": "https://dxal.58.com/ershoufang/",
+    "province": ""
+  },
+  "安达": {
+    "url": "https://shanda.58.com/ershoufang/",
+    "province": ""
+  },
+  "肇东": {
+    "url": "https://shzhaodong.58.com/ershoufang/",
+    "province": ""
+  },
+  "肇州": {
+    "url": "https://zhaozhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "宜昌": {
+    "url": "https://yc.58.com/ershoufang/",
+    "province": ""
+  },
+  "襄阳": {
+    "url": "https://xf.58.com/ershoufang/",
+    "province": ""
+  },
+  "荆州": {
+    "url": "https://jingzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "十堰": {
+    "url": "https://shiyan.58.com/ershoufang/",
+    "province": ""
+  },
+  "黄石": {
+    "url": "https://hshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "孝感": {
+    "url": "https://xiaogan.58.com/ershoufang/",
+    "province": ""
+  },
+  "黄冈": {
+    "url": "https://hg.58.com/ershoufang/",
+    "province": ""
+  },
+  "恩施": {
+    "url": "https://es.58.com/ershoufang/",
+    "province": ""
+  },
+  "荆门": {
+    "url": "https://jingmen.58.com/ershoufang/",
+    "province": ""
+  },
+  "咸宁": {
+    "url": "https://xianning.58.com/ershoufang/",
+    "province": ""
+  },
+  "鄂州": {
+    "url": "https://ez.58.com/ershoufang/",
+    "province": ""
+  },
+  "随州": {
+    "url": "https://suizhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "潜江": {
+    "url": "https://qianjiang.58.com/ershoufang/",
+    "province": ""
+  },
+  "天门": {
+    "url": "https://tm.58.com/ershoufang/",
+    "province": ""
+  },
+  "仙桃": {
+    "url": "https://xiantao.58.com/ershoufang/",
+    "province": ""
+  },
+  "神农架": {
+    "url": "https://snj.58.com/ershoufang/",
+    "province": ""
+  },
+  "宜都": {
+    "url": "https://yidou.58.com/ershoufang/",
+    "province": ""
+  },
+  "汉川": {
+    "url": "https://hanchuan.58.com/ershoufang/",
+    "province": ""
+  },
+  "枣阳": {
+    "url": "https://zaoyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "武穴": {
+    "url": "https://wuxueshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "钟祥": {
+    "url": "https://zhongxiangshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "京山": {
+    "url": "https://jingshanxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "沙洋": {
+    "url": "https://shayangxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "松滋": {
+    "url": "https://songzi.58.com/ershoufang/",
+    "province": ""
+  },
+  "广水": {
+    "url": "https://guangshuishi.58.com/ershoufang/",
+    "province": ""
+  },
+  "赤壁": {
+    "url": "https://chibishi.58.com/ershoufang/",
+    "province": ""
+  },
+  "老河口": {
+    "url": "https://laohekou.58.com/ershoufang/",
+    "province": ""
+  },
+  "谷城": {
+    "url": "https://gucheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "宜城": {
+    "url": "https://yichengshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "南漳": {
+    "url": "https://nanzhang.58.com/ershoufang/",
+    "province": ""
+  },
+  "云梦": {
+    "url": "https://yunmeng.58.com/ershoufang/",
+    "province": ""
+  },
+  "安陆": {
+    "url": "https://anlu.58.com/ershoufang/",
+    "province": ""
+  },
+  "大悟": {
+    "url": "https://dawu.58.com/ershoufang/",
+    "province": ""
+  },
+  "孝昌": {
+    "url": "https://xiaochang.58.com/ershoufang/",
+    "province": ""
+  },
+  "当阳": {
+    "url": "https://dangyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "枝江": {
+    "url": "https://zhijiang.58.com/ershoufang/",
+    "province": ""
+  },
+  "嘉鱼": {
+    "url": "https://jiayuxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "随县": {
+    "url": "https://suixia.58.com/ershoufang/",
+    "province": ""
+  },
+  "长沙": {
+    "url": "https://cs.58.com/ershoufang/",
+    "province": ""
+  },
+  "株洲": {
+    "url": "https://zhuzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "益阳": {
+    "url": "https://yiyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "常德": {
+    "url": "https://changde.58.com/ershoufang/",
+    "province": ""
+  },
+  "衡阳": {
+    "url": "https://hy.58.com/ershoufang/",
+    "province": ""
+  },
+  "湘潭": {
+    "url": "https://xiangtan.58.com/ershoufang/",
+    "province": ""
+  },
+  "岳阳": {
+    "url": "https://yy.58.com/ershoufang/",
+    "province": ""
+  },
+  "郴州": {
+    "url": "https://chenzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "邵阳": {
+    "url": "https://shaoyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "怀化": {
+    "url": "https://hh.58.com/ershoufang/",
+    "province": ""
+  },
+  "永州": {
+    "url": "https://yongzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "娄底": {
+    "url": "https://ld.58.com/ershoufang/",
+    "province": ""
+  },
+  "湘西": {
+    "url": "https://xiangxi.58.com/ershoufang/",
+    "province": ""
+  },
+  "张家界": {
+    "url": "https://zjj.58.com/ershoufang/",
+    "province": ""
+  },
+  "醴陵": {
+    "url": "https://liling.58.com/ershoufang/",
+    "province": ""
+  },
+  "澧县": {
+    "url": "https://lixian.58.com/ershoufang/",
+    "province": ""
+  },
+  "桂阳": {
+    "url": "https://czguiyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "资兴": {
+    "url": "https://zixing.58.com/ershoufang/",
+    "province": ""
+  },
+  "永兴": {
+    "url": "https://yongxing.58.com/ershoufang/",
+    "province": ""
+  },
+  "常宁": {
+    "url": "https://changningshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "祁东": {
+    "url": "https://qidongxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "衡东": {
+    "url": "https://hengdong.58.com/ershoufang/",
+    "province": ""
+  },
+  "冷水江": {
+    "url": "https://lengshuijiangshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "涟源": {
+    "url": "https://lianyuanshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "双峰": {
+    "url": "https://shuangfengxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "邵阳县": {
+    "url": "https://shaoyangxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "邵东": {
+    "url": "https://shaodongxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "沅江": {
+    "url": "https://yuanjiangs.58.com/ershoufang/",
+    "province": ""
+  },
+  "南县": {
+    "url": "https://nanxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "祁阳": {
+    "url": "https://qiyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "湘阴": {
+    "url": "https://xiangyin.58.com/ershoufang/",
+    "province": ""
+  },
+  "华容": {
+    "url": "https://huarong.58.com/ershoufang/",
+    "province": ""
+  },
+  "慈利": {
+    "url": "https://cilixian.58.com/ershoufang/",
+    "province": ""
+  },
+  "攸县": {
+    "url": "https://zzyouxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "石家庄": {
+    "url": "https://sjz.58.com/ershoufang/",
+    "province": ""
+  },
+  "保定": {
+    "url": "https://bd.58.com/ershoufang/",
+    "province": ""
+  },
+  "唐山": {
+    "url": "https://ts.58.com/ershoufang/",
+    "province": ""
+  },
+  "廊坊": {
+    "url": "https://lf.58.com/ershoufang/",
+    "province": ""
+  },
+  "邯郸": {
+    "url": "https://hd.58.com/ershoufang/",
+    "province": ""
+  },
+  "秦皇岛": {
+    "url": "https://qhd.58.com/ershoufang/",
+    "province": ""
+  },
+  "沧州": {
+    "url": "https://cangzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "邢台": {
+    "url": "https://xt.58.com/ershoufang/",
+    "province": ""
+  },
+  "衡水": {
+    "url": "https://hs.58.com/ershoufang/",
+    "province": ""
+  },
+  "张家口": {
+    "url": "https://zjk.58.com/ershoufang/",
+    "province": ""
+  },
+  "承德": {
+    "url": "https://chengde.58.com/ershoufang/",
+    "province": ""
+  },
+  "定州": {
+    "url": "https://dingzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "馆陶": {
+    "url": "https://gt.58.com/ershoufang/",
+    "province": ""
+  },
+  "张北": {
+    "url": "https://zhangbei.58.com/ershoufang/",
+    "province": ""
+  },
+  "赵县": {
+    "url": "https://zx.58.com/ershoufang/",
+    "province": ""
+  },
+  "正定": {
+    "url": "https://zd.58.com/ershoufang/",
+    "province": ""
+  },
+  "迁安市": {
+    "url": "https://qianan.58.com/ershoufang/",
+    "province": ""
+  },
+  "任丘": {
+    "url": "https://renqiu.58.com/ershoufang/",
+    "province": ""
+  },
+  "三河": {
+    "url": "https://sanhe.58.com/ershoufang/",
+    "province": ""
+  },
+  "武安": {
+    "url": "https://wuan.58.com/ershoufang/",
+    "province": ""
+  },
+  "雄安新区": {
+    "url": "https://xionganxinqu.58.com/ershoufang/",
+    "province": ""
+  },
+  "燕郊": {
+    "url": "https://lfyanjiao.58.com/ershoufang/",
+    "province": ""
+  },
+  "涿州": {
+    "url": "https://zhuozhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "河间": {
+    "url": "https://hejian.58.com/ershoufang/",
+    "province": ""
+  },
+  "黄骅": {
+    "url": "https://huanghua.58.com/ershoufang/",
+    "province": ""
+  },
+  "沧县": {
+    "url": "https://cangxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "磁县": {
+    "url": "https://cixian.58.com/ershoufang/",
+    "province": ""
+  },
+  "涉县": {
+    "url": "https://shexian.58.com/ershoufang/",
+    "province": ""
+  },
+  "霸州": {
+    "url": "https://bazhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "香河": {
+    "url": "https://xianghe.58.com/ershoufang/",
+    "province": ""
+  },
+  "固安": {
+    "url": "https://lfguan.58.com/ershoufang/",
+    "province": ""
+  },
+  "遵化市": {
+    "url": "https://zunhua.58.com/ershoufang/",
+    "province": ""
+  },
+  "迁西": {
+    "url": "https://qianxixian.58.com/ershoufang/",
+    "province": ""
+  },
+  "玉田": {
+    "url": "https://yutianxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "滦南": {
+    "url": "https://luannanxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "沙河": {
+    "url": "https://shaheshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "苏州": {
+    "url": "https://su.58.com/ershoufang/",
+    "province": ""
+  },
+  "无锡": {
+    "url": "https://wx.58.com/ershoufang/",
+    "province": ""
+  },
+  "常州": {
+    "url": "https://cz.58.com/ershoufang/",
+    "province": ""
+  },
+  "徐州": {
+    "url": "https://xz.58.com/ershoufang/",
+    "province": ""
+  },
+  "南通": {
+    "url": "https://nt.58.com/ershoufang/",
+    "province": ""
+  },
+  "扬州": {
+    "url": "https://yz.58.com/ershoufang/",
+    "province": ""
+  },
+  "盐城": {
+    "url": "https://yancheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "淮安": {
+    "url": "https://ha.58.com/ershoufang/",
+    "province": ""
+  },
+  "连云港": {
+    "url": "https://lyg.58.com/ershoufang/",
+    "province": ""
+  },
+  "泰州": {
+    "url": "https://taizhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "宿迁": {
+    "url": "https://suqian.58.com/ershoufang/",
+    "province": ""
+  },
+  "镇江": {
+    "url": "https://zj.58.com/ershoufang/",
+    "province": ""
+  },
+  "沭阳": {
+    "url": "https://shuyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "大丰": {
+    "url": "https://dafeng.58.com/ershoufang/",
+    "province": ""
+  },
+  "如皋": {
+    "url": "https://rugao.58.com/ershoufang/",
+    "province": ""
+  },
+  "启东": {
+    "url": "https://qidong.58.com/ershoufang/",
+    "province": ""
+  },
+  "溧阳": {
+    "url": "https://liyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "海门": {
+    "url": "https://haimen.58.com/ershoufang/",
+    "province": ""
+  },
+  "东海": {
+    "url": "https://donghai.58.com/ershoufang/",
+    "province": ""
+  },
+  "扬中": {
+    "url": "https://yangzhong.58.com/ershoufang/",
+    "province": ""
+  },
+  "兴化": {
+    "url": "https://xinghuashi.58.com/ershoufang/",
+    "province": ""
+  },
+  "新沂": {
+    "url": "https://xinyishi.58.com/ershoufang/",
+    "province": ""
+  },
+  "泰兴": {
+    "url": "https://taixing.58.com/ershoufang/",
+    "province": ""
+  },
+  "如东": {
+    "url": "https://rudong.58.com/ershoufang/",
+    "province": ""
+  },
+  "邳州": {
+    "url": "https://pizhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "沛县": {
+    "url": "https://xzpeixian.58.com/ershoufang/",
+    "province": ""
+  },
+  "靖江": {
+    "url": "https://jingjiang.58.com/ershoufang/",
+    "province": ""
+  },
+  "建湖": {
+    "url": "https://jianhu.58.com/ershoufang/",
+    "province": ""
+  },
+  "海安": {
+    "url": "https://haian.58.com/ershoufang/",
+    "province": ""
+  },
+  "东台": {
+    "url": "https://dongtai.58.com/ershoufang/",
+    "province": ""
+  },
+  "丹阳": {
+    "url": "https://danyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "宝应县": {
+    "url": "https://baoyingx.58.com/ershoufang/",
+    "province": ""
+  },
+  "灌南": {
+    "url": "https://guannan.58.com/ershoufang/",
+    "province": ""
+  },
+  "灌云": {
+    "url": "https://guanyun.58.com/ershoufang/",
+    "province": ""
+  },
+  "姜堰": {
+    "url": "https://jiangyan.58.com/ershoufang/",
+    "province": ""
+  },
+  "金坛": {
+    "url": "https://jintan.58.com/ershoufang/",
+    "province": ""
+  },
+  "昆山": {
+    "url": "https://szkunshan.58.com/ershoufang/",
+    "province": ""
+  },
+  "泗洪": {
+    "url": "https://sihong.58.com/ershoufang/",
+    "province": ""
+  },
+  "泗阳": {
+    "url": "https://siyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "句容": {
+    "url": "https://jurong.58.com/ershoufang/",
+    "province": ""
+  },
+  "射阳": {
+    "url": "https://sheyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "阜宁": {
+    "url": "https://funingxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "响水": {
+    "url": "https://xiangshui.58.com/ershoufang/",
+    "province": ""
+  },
+  "盱眙": {
+    "url": "https://xuyi.58.com/ershoufang/",
+    "province": ""
+  },
+  "金湖": {
+    "url": "https://jinhu.58.com/ershoufang/",
+    "province": ""
+  },
+  "江阴": {
+    "url": "https://jiangyins.58.com/ershoufang/",
+    "province": ""
+  },
+  "南昌": {
+    "url": "https://nc.58.com/ershoufang/",
+    "province": ""
+  },
+  "赣州": {
+    "url": "https://ganzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "九江": {
+    "url": "https://jj.58.com/ershoufang/",
+    "province": ""
+  },
+  "宜春": {
+    "url": "https://yichun.58.com/ershoufang/",
+    "province": ""
+  },
+  "吉安": {
+    "url": "https://ja.58.com/ershoufang/",
+    "province": ""
+  },
+  "上饶": {
+    "url": "https://sr.58.com/ershoufang/",
+    "province": ""
+  },
+  "萍乡": {
+    "url": "https://px.58.com/ershoufang/",
+    "province": ""
+  },
+  "抚州": {
+    "url": "https://fuzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "景德镇": {
+    "url": "https://jdz.58.com/ershoufang/",
+    "province": ""
+  },
+  "新余": {
+    "url": "https://xinyu.58.com/ershoufang/",
+    "province": ""
+  },
+  "鹰潭": {
+    "url": "https://yingtan.58.com/ershoufang/",
+    "province": ""
+  },
+  "永新": {
+    "url": "https://yxx.58.com/ershoufang/",
+    "province": ""
+  },
+  "乐平": {
+    "url": "https://lepingshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "进贤": {
+    "url": "https://jinxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "分宜": {
+    "url": "https://fenyi.58.com/ershoufang/",
+    "province": ""
+  },
+  "丰城": {
+    "url": "https://fengchengshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "樟树": {
+    "url": "https://zhangshu.58.com/ershoufang/",
+    "province": ""
+  },
+  "高安": {
+    "url": "https://gaoan.58.com/ershoufang/",
+    "province": ""
+  },
+  "余江": {
+    "url": "https://yujiang.58.com/ershoufang/",
+    "province": ""
+  },
+  "南城": {
+    "url": "https://nanchengx.58.com/ershoufang/",
+    "province": ""
+  },
+  "浮梁": {
+    "url": "https://fuliangxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "长春": {
+    "url": "https://cc.58.com/ershoufang/",
+    "province": ""
+  },
+  "吉林": {
+    "url": "https://jl.58.com/ershoufang/",
+    "province": ""
+  },
+  "四平": {
+    "url": "https://sp.58.com/ershoufang/",
+    "province": ""
+  },
+  "延边": {
+    "url": "https://yanbian.58.com/ershoufang/",
+    "province": ""
+  },
+  "松原": {
+    "url": "https://songyuan.58.com/ershoufang/",
+    "province": ""
+  },
+  "白城": {
+    "url": "https://bc.58.com/ershoufang/",
+    "province": ""
+  },
+  "通化": {
+    "url": "https://th.58.com/ershoufang/",
+    "province": ""
+  },
+  "白山": {
+    "url": "https://baishan.58.com/ershoufang/",
+    "province": ""
+  },
+  "辽源": {
+    "url": "https://liaoyuan.58.com/ershoufang/",
+    "province": ""
+  },
+  "公主岭": {
+    "url": "https://gongzhuling.58.com/ershoufang/",
+    "province": ""
+  },
+  "梅河口": {
+    "url": "https://meihekou.58.com/ershoufang/",
+    "province": ""
+  },
+  "扶余": {
+    "url": "https://fuyuxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "长岭": {
+    "url": "https://changlingxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "桦甸": {
+    "url": "https://huadian.58.com/ershoufang/",
+    "province": ""
+  },
+  "磐石": {
+    "url": "https://panshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "梨树县": {
+    "url": "https://lishu.58.com/ershoufang/",
+    "province": ""
+  },
+  "沈阳": {
+    "url": "https://sy.58.com/ershoufang/",
+    "province": ""
+  },
+  "大连": {
+    "url": "https://dl.58.com/ershoufang/",
+    "province": ""
+  },
+  "鞍山": {
+    "url": "https://as.58.com/ershoufang/",
+    "province": ""
+  },
+  "锦州": {
+    "url": "https://jinzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "抚顺": {
+    "url": "https://fushun.58.com/ershoufang/",
+    "province": ""
+  },
+  "营口": {
+    "url": "https://yk.58.com/ershoufang/",
+    "province": ""
+  },
+  "盘锦": {
+    "url": "https://pj.58.com/ershoufang/",
+    "province": ""
+  },
+  "朝阳": {
+    "url": "https://cy.58.com/ershoufang/",
+    "province": ""
+  },
+  "丹东": {
+    "url": "https://dandong.58.com/ershoufang/",
+    "province": ""
+  },
+  "辽阳": {
+    "url": "https://liaoyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "本溪": {
+    "url": "https://benxi.58.com/ershoufang/",
+    "province": ""
+  },
+  "葫芦岛": {
+    "url": "https://hld.58.com/ershoufang/",
+    "province": ""
+  },
+  "铁岭": {
+    "url": "https://tl.58.com/ershoufang/",
+    "province": ""
+  },
+  "阜新": {
+    "url": "https://fx.58.com/ershoufang/",
+    "province": ""
+  },
+  "庄河": {
+    "url": "https://pld.58.com/ershoufang/",
+    "province": ""
+  },
+  "瓦房店": {
+    "url": "https://wfd.58.com/ershoufang/",
+    "province": ""
+  },
+  "灯塔": {
+    "url": "https://dengta.58.com/ershoufang/",
+    "province": ""
+  },
+  "凤城": {
+    "url": "https://fengcheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "北票": {
+    "url": "https://beipiao.58.com/ershoufang/",
+    "province": ""
+  },
+  "开原": {
+    "url": "https://kaiyuan.58.com/ershoufang/",
+    "province": ""
+  },
+  "银川": {
+    "url": "https://yinchuan.58.com/ershoufang/",
+    "province": ""
+  },
+  "吴忠": {
+    "url": "https://wuzhong.58.com/ershoufang/",
+    "province": ""
+  },
+  "石嘴山": {
+    "url": "https://szs.58.com/ershoufang/",
+    "province": ""
+  },
+  "中卫": {
+    "url": "https://zw.58.com/ershoufang/",
+    "province": ""
+  },
+  "固原": {
+    "url": "https://guyuan.58.com/ershoufang/",
+    "province": ""
+  },
+  "呼和浩特": {
+    "url": "https://hu.58.com/ershoufang/",
+    "province": ""
+  },
+  "包头": {
+    "url": "https://bt.58.com/ershoufang/",
+    "province": ""
+  },
+  "赤峰": {
+    "url": "https://chifeng.58.com/ershoufang/",
+    "province": ""
+  },
+  "鄂尔多斯": {
+    "url": "https://erds.58.com/ershoufang/",
+    "province": ""
+  },
+  "通辽": {
+    "url": "https://tongliao.58.com/ershoufang/",
+    "province": ""
+  },
+  "呼伦贝尔": {
+    "url": "https://hlbe.58.com/ershoufang/",
+    "province": ""
+  },
+  "巴彦淖尔市": {
+    "url": "https://bycem.58.com/ershoufang/",
+    "province": ""
+  },
+  "乌兰察布": {
+    "url": "https://wlcb.58.com/ershoufang/",
+    "province": ""
+  },
+  "锡林郭勒": {
+    "url": "https://xl.58.com/ershoufang/",
+    "province": ""
+  },
+  "兴安盟": {
+    "url": "https://xam.58.com/ershoufang/",
+    "province": ""
+  },
+  "乌海": {
+    "url": "https://wuhai.58.com/ershoufang/",
+    "province": ""
+  },
+  "阿拉善盟": {
+    "url": "https://alsm.58.com/ershoufang/",
+    "province": ""
+  },
+  "海拉尔": {
+    "url": "https://hlr.58.com/ershoufang/",
+    "province": ""
+  },
+  "西宁": {
+    "url": "https://xn.58.com/ershoufang/",
+    "province": ""
+  },
+  "海西": {
+    "url": "https://hx.58.com/ershoufang/",
+    "province": ""
+  },
+  "海北": {
+    "url": "https://haibei.58.com/ershoufang/",
+    "province": ""
+  },
+  "果洛": {
+    "url": "https://guoluo.58.com/ershoufang/",
+    "province": ""
+  },
+  "海东": {
+    "url": "https://haidong.58.com/ershoufang/",
+    "province": ""
+  },
+  "黄南": {
+    "url": "https://huangnan.58.com/ershoufang/",
+    "province": ""
+  },
+  "玉树": {
+    "url": "https://ys.58.com/ershoufang/",
+    "province": ""
+  },
+  "海南": {
+    "url": "https://hainan.58.com/ershoufang/",
+    "province": ""
+  },
+  "格尔木": {
+    "url": "https://geermushi.58.com/ershoufang/",
+    "province": ""
+  },
+  "青岛": {
+    "url": "https://qd.58.com/ershoufang/",
+    "province": ""
+  },
+  "济南": {
+    "url": "https://jn.58.com/ershoufang/",
+    "province": ""
+  },
+  "烟台": {
+    "url": "https://yt.58.com/ershoufang/",
+    "province": ""
+  },
+  "潍坊": {
+    "url": "https://wf.58.com/ershoufang/",
+    "province": ""
+  },
+  "临沂": {
+    "url": "https://linyi.58.com/ershoufang/",
+    "province": ""
+  },
+  "淄博": {
+    "url": "https://zb.58.com/ershoufang/",
+    "province": ""
+  },
+  "济宁": {
+    "url": "https://jining.58.com/ershoufang/",
+    "province": ""
+  },
+  "泰安": {
+    "url": "https://ta.58.com/ershoufang/",
+    "province": ""
+  },
+  "聊城": {
+    "url": "https://lc.58.com/ershoufang/",
+    "province": ""
+  },
+  "威海": {
+    "url": "https://weihai.58.com/ershoufang/",
+    "province": ""
+  },
+  "枣庄": {
+    "url": "https://zaozhuang.58.com/ershoufang/",
+    "province": ""
+  },
+  "德州": {
+    "url": "https://dz.58.com/ershoufang/",
+    "province": ""
+  },
+  "日照": {
+    "url": "https://rizhao.58.com/ershoufang/",
+    "province": ""
+  },
+  "东营": {
+    "url": "https://dy.58.com/ershoufang/",
+    "province": ""
+  },
+  "菏泽": {
+    "url": "https://heze.58.com/ershoufang/",
+    "province": ""
+  },
+  "滨州": {
+    "url": "https://bz.58.com/ershoufang/",
+    "province": ""
+  },
+  "莱芜": {
+    "url": "https://lw.58.com/ershoufang/",
+    "province": ""
+  },
+  "章丘": {
+    "url": "https://zhangqiu.58.com/ershoufang/",
+    "province": ""
+  },
+  "垦利": {
+    "url": "https://kl.58.com/ershoufang/",
+    "province": ""
+  },
+  "诸城": {
+    "url": "https://zc.58.com/ershoufang/",
+    "province": ""
+  },
+  "寿光": {
+    "url": "https://shouguang.58.com/ershoufang/",
+    "province": ""
+  },
+  "龙口": {
+    "url": "https://longkou.58.com/ershoufang/",
+    "province": ""
+  },
+  "曹县": {
+    "url": "https://caoxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "单县": {
+    "url": "https://shanxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "肥城": {
+    "url": "https://feicheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "高密": {
+    "url": "https://gaomi.58.com/ershoufang/",
+    "province": ""
+  },
+  "广饶": {
+    "url": "https://guangrao.58.com/ershoufang/",
+    "province": ""
+  },
+  "桓台": {
+    "url": "https://huantaixian.58.com/ershoufang/",
+    "province": ""
+  },
+  "莒县": {
+    "url": "https://juxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "莱州": {
+    "url": "https://laizhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "蓬莱": {
+    "url": "https://penglai.58.com/ershoufang/",
+    "province": ""
+  },
+  "青州": {
+    "url": "https://qingzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "荣成": {
+    "url": "https://rongcheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "乳山": {
+    "url": "https://rushan.58.com/ershoufang/",
+    "province": ""
+  },
+  "滕州": {
+    "url": "https://tengzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "新泰": {
+    "url": "https://xintai.58.com/ershoufang/",
+    "province": ""
+  },
+  "招远": {
+    "url": "https://zhaoyuan.58.com/ershoufang/",
+    "province": ""
+  },
+  "邹城": {
+    "url": "https://zoucheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "邹平": {
+    "url": "https://zouping.58.com/ershoufang/",
+    "province": ""
+  },
+  "临清": {
+    "url": "https://linqing.58.com/ershoufang/",
+    "province": ""
+  },
+  "茌平": {
+    "url": "https://chiping.58.com/ershoufang/",
+    "province": ""
+  },
+  "郓城": {
+    "url": "https://hzyc.58.com/ershoufang/",
+    "province": ""
+  },
+  "博兴": {
+    "url": "https://boxing.58.com/ershoufang/",
+    "province": ""
+  },
+  "东明": {
+    "url": "https://dongming.58.com/ershoufang/",
+    "province": ""
+  },
+  "巨野": {
+    "url": "https://juye.58.com/ershoufang/",
+    "province": ""
+  },
+  "无棣": {
+    "url": "https://wudi.58.com/ershoufang/",
+    "province": ""
+  },
+  "齐河": {
+    "url": "https://qihe.58.com/ershoufang/",
+    "province": ""
+  },
+  "微山": {
+    "url": "https://weishan.58.com/ershoufang/",
+    "province": ""
+  },
+  "禹城": {
+    "url": "https://yuchengshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "临邑": {
+    "url": "https://linyixianq.58.com/ershoufang/",
+    "province": ""
+  },
+  "乐陵": {
+    "url": "https://leling.58.com/ershoufang/",
+    "province": ""
+  },
+  "莱阳": {
+    "url": "https://laiyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "宁津": {
+    "url": "https://ningjin.58.com/ershoufang/",
+    "province": ""
+  },
+  "高唐": {
+    "url": "https://gaotang.58.com/ershoufang/",
+    "province": ""
+  },
+  "莘县": {
+    "url": "https://shenxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "阳谷": {
+    "url": "https://yanggu.58.com/ershoufang/",
+    "province": ""
+  },
+  "冠县": {
+    "url": "https://guanxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "平邑": {
+    "url": "https://pingyi.58.com/ershoufang/",
+    "province": ""
+  },
+  "郯城": {
+    "url": "https://tancheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "沂源": {
+    "url": "https://yiyuanxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "汶上": {
+    "url": "https://wenshang.58.com/ershoufang/",
+    "province": ""
+  },
+  "梁山": {
+    "url": "https://liangshanx.58.com/ershoufang/",
+    "province": ""
+  },
+  "利津": {
+    "url": "https://lijin.58.com/ershoufang/",
+    "province": ""
+  },
+  "沂南": {
+    "url": "https://yinanxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "栖霞": {
+    "url": "https://qixia.58.com/ershoufang/",
+    "province": ""
+  },
+  "宁阳": {
+    "url": "https://ningyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "东平": {
+    "url": "https://dongping.58.com/ershoufang/",
+    "province": ""
+  },
+  "昌邑": {
+    "url": "https://changyishi.58.com/ershoufang/",
+    "province": ""
+  },
+  "安丘": {
+    "url": "https://anqiu.58.com/ershoufang/",
+    "province": ""
+  },
+  "昌乐": {
+    "url": "https://changle.58.com/ershoufang/",
+    "province": ""
+  },
+  "临朐": {
+    "url": "https://linqu.58.com/ershoufang/",
+    "province": ""
+  },
+  "鄄城": {
+    "url": "https://juancheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "太原": {
+    "url": "https://ty.58.com/ershoufang/",
+    "province": ""
+  },
+  "临汾": {
+    "url": "https://linfen.58.com/ershoufang/",
+    "province": ""
+  },
+  "大同": {
+    "url": "https://dt.58.com/ershoufang/",
+    "province": ""
+  },
+  "运城": {
+    "url": "https://yuncheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "晋中": {
+    "url": "https://jz.58.com/ershoufang/",
+    "province": ""
+  },
+  "长治": {
+    "url": "https://changzhi.58.com/ershoufang/",
+    "province": ""
+  },
+  "晋城": {
+    "url": "https://jincheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "阳泉": {
+    "url": "https://yq.58.com/ershoufang/",
+    "province": ""
+  },
+  "吕梁": {
+    "url": "https://lvliang.58.com/ershoufang/",
+    "province": ""
+  },
+  "忻州": {
+    "url": "https://xinzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "朔州": {
+    "url": "https://shuozhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "临猗": {
+    "url": "https://linyixian.58.com/ershoufang/",
+    "province": ""
+  },
+  "清徐": {
+    "url": "https://qingxu.58.com/ershoufang/",
+    "province": ""
+  },
+  "柳林": {
+    "url": "https://liulin.58.com/ershoufang/",
+    "province": ""
+  },
+  "高平": {
+    "url": "https://gaoping.58.com/ershoufang/",
+    "province": ""
+  },
+  "泽州": {
+    "url": "https://zezhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "襄垣": {
+    "url": "https://xiangyuanxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "孝义": {
+    "url": "https://xiaoyi.58.com/ershoufang/",
+    "province": ""
+  },
+  "西安": {
+    "url": "https://xa.58.com/ershoufang/",
+    "province": ""
+  },
+  "咸阳": {
+    "url": "https://xianyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "宝鸡": {
+    "url": "https://baoji.58.com/ershoufang/",
+    "province": ""
+  },
+  "渭南": {
+    "url": "https://wn.58.com/ershoufang/",
+    "province": ""
+  },
+  "汉中": {
+    "url": "https://hanzhong.58.com/ershoufang/",
+    "province": ""
+  },
+  "榆林": {
+    "url": "https://yl.58.com/ershoufang/",
+    "province": ""
+  },
+  "延安": {
+    "url": "https://yanan.58.com/ershoufang/",
+    "province": ""
+  },
+  "安康": {
+    "url": "https://ankang.58.com/ershoufang/",
+    "province": ""
+  },
+  "商洛": {
+    "url": "https://sl.58.com/ershoufang/",
+    "province": ""
+  },
+  "铜川": {
+    "url": "https://tc.58.com/ershoufang/",
+    "province": ""
+  },
+  "神木": {
+    "url": "https://shenmu.58.com/ershoufang/",
+    "province": ""
+  },
+  "韩城": {
+    "url": "https://hancheng.58.com/ershoufang/",
+    "province": ""
+  },
+  "府谷": {
+    "url": "https://fugu.58.com/ershoufang/",
+    "province": ""
+  },
+  "靖边": {
+    "url": "https://jingbian.58.com/ershoufang/",
+    "province": ""
+  },
+  "定边": {
+    "url": "https://dingbian.58.com/ershoufang/",
+    "province": ""
+  },
+  "绵阳": {
+    "url": "https://mianyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "德阳": {
+    "url": "https://deyang.58.com/ershoufang/",
+    "province": ""
+  },
+  "南充": {
+    "url": "https://nanchong.58.com/ershoufang/",
+    "province": ""
+  },
+  "宜宾": {
+    "url": "https://yb.58.com/ershoufang/",
+    "province": ""
+  },
+  "自贡": {
+    "url": "https://zg.58.com/ershoufang/",
+    "province": ""
+  },
+  "乐山": {
+    "url": "https://ls.58.com/ershoufang/",
+    "province": ""
+  },
+  "泸州": {
+    "url": "https://luzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "达州": {
+    "url": "https://dazhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "内江": {
+    "url": "https://scnj.58.com/ershoufang/",
+    "province": ""
+  },
+  "遂宁": {
+    "url": "https://suining.58.com/ershoufang/",
+    "province": ""
+  },
+  "攀枝花": {
+    "url": "https://panzhihua.58.com/ershoufang/",
+    "province": ""
+  },
+  "眉山": {
+    "url": "https://ms.58.com/ershoufang/",
+    "province": ""
+  },
+  "广安": {
+    "url": "https://ga.58.com/ershoufang/",
+    "province": ""
+  },
+  "资阳": {
+    "url": "https://zy.58.com/ershoufang/",
+    "province": ""
+  },
+  "凉山": {
+    "url": "https://liangshan.58.com/ershoufang/",
+    "province": ""
+  },
+  "广元": {
+    "url": "https://guangyuan.58.com/ershoufang/",
+    "province": ""
+  },
+  "雅安": {
+    "url": "https://ya.58.com/ershoufang/",
+    "province": ""
+  },
+  "巴中": {
+    "url": "https://bazhong.58.com/ershoufang/",
+    "province": ""
+  },
+  "阿坝": {
+    "url": "https://ab.58.com/ershoufang/",
+    "province": ""
+  },
+  "甘孜": {
+    "url": "https://ganzi.58.com/ershoufang/",
+    "province": ""
+  },
+  "安岳": {
+    "url": "https://anyuexian.58.com/ershoufang/",
+    "province": ""
+  },
+  "广汉": {
+    "url": "https://guanghanshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "简阳": {
+    "url": "https://jianyangshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "仁寿": {
+    "url": "https://renshouxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "射洪": {
+    "url": "https://shehongxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "大竹": {
+    "url": "https://dazu.58.com/ershoufang/",
+    "province": ""
+  },
+  "宣汉": {
+    "url": "https://xuanhan.58.com/ershoufang/",
+    "province": ""
+  },
+  "渠县": {
+    "url": "https://qux.58.com/ershoufang/",
+    "province": ""
+  },
+  "长宁": {
+    "url": "https://changningx.58.com/ershoufang/",
+    "province": ""
+  },
+  "乌鲁木齐": {
+    "url": "https://xj.58.com/ershoufang/",
+    "province": ""
+  },
+  "昌吉": {
+    "url": "https://changji.58.com/ershoufang/",
+    "province": ""
+  },
+  "巴音郭楞": {
+    "url": "https://bygl.58.com/ershoufang/",
+    "province": ""
+  },
+  "伊犁": {
+    "url": "https://yili.58.com/ershoufang/",
+    "province": ""
+  },
+  "阿克苏": {
+    "url": "https://aks.58.com/ershoufang/",
+    "province": ""
+  },
+  "喀什": {
+    "url": "https://ks.58.com/ershoufang/",
+    "province": ""
+  },
+  "哈密": {
+    "url": "https://hami.58.com/ershoufang/",
+    "province": ""
+  },
+  "克拉玛依": {
+    "url": "https://klmy.58.com/ershoufang/",
+    "province": ""
+  },
+  "博尔塔拉": {
+    "url": "https://betl.58.com/ershoufang/",
+    "province": ""
+  },
+  "吐鲁番": {
+    "url": "https://tlf.58.com/ershoufang/",
+    "province": ""
+  },
+  "和田": {
+    "url": "https://ht.58.com/ershoufang/",
+    "province": ""
+  },
+  "石河子": {
+    "url": "https://shz.58.com/ershoufang/",
+    "province": ""
+  },
+  "克孜勒苏": {
+    "url": "https://kzls.58.com/ershoufang/",
+    "province": ""
+  },
+  "阿拉尔": {
+    "url": "https://ale.58.com/ershoufang/",
+    "province": ""
+  },
+  "五家渠": {
+    "url": "https://wjq.58.com/ershoufang/",
+    "province": ""
+  },
+  "图木舒克": {
+    "url": "https://tmsk.58.com/ershoufang/",
+    "province": ""
+  },
+  "库尔勒": {
+    "url": "https://kuerleshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "阿勒泰": {
+    "url": "https://alt.58.com/ershoufang/",
+    "province": ""
+  },
+  "塔城": {
+    "url": "https://tac.58.com/ershoufang/",
+    "province": ""
+  },
+  "拉萨": {
+    "url": "https://lasa.58.com/ershoufang/",
+    "province": ""
+  },
+  "日喀则": {
+    "url": "https://rkz.58.com/ershoufang/",
+    "province": ""
+  },
+  "山南": {
+    "url": "https://sn.58.com/ershoufang/",
+    "province": ""
+  },
+  "林芝": {
+    "url": "https://linzhi.58.com/ershoufang/",
+    "province": ""
+  },
+  "昌都": {
+    "url": "https://changdu.58.com/ershoufang/",
+    "province": ""
+  },
+  "那曲": {
+    "url": "https://nq.58.com/ershoufang/",
+    "province": ""
+  },
+  "阿里": {
+    "url": "https://al.58.com/ershoufang/",
+    "province": ""
+  },
+  "日土": {
+    "url": "https://rituxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "改则": {
+    "url": "https://gaizexian.58.com/ershoufang/",
+    "province": ""
+  },
+  "昆明": {
+    "url": "https://km.58.com/ershoufang/",
+    "province": ""
+  },
+  "曲靖": {
+    "url": "https://qj.58.com/ershoufang/",
+    "province": ""
+  },
+  "大理": {
+    "url": "https://dali.58.com/ershoufang/",
+    "province": ""
+  },
+  "红河": {
+    "url": "https://honghe.58.com/ershoufang/",
+    "province": ""
+  },
+  "玉溪": {
+    "url": "https://yx.58.com/ershoufang/",
+    "province": ""
+  },
+  "丽江": {
+    "url": "https://lj.58.com/ershoufang/",
+    "province": ""
+  },
+  "文山": {
+    "url": "https://ws.58.com/ershoufang/",
+    "province": ""
+  },
+  "楚雄": {
+    "url": "https://cx.58.com/ershoufang/",
+    "province": ""
+  },
+  "西双版纳": {
+    "url": "https://bn.58.com/ershoufang/",
+    "province": ""
+  },
+  "昭通": {
+    "url": "https://zt.58.com/ershoufang/",
+    "province": ""
+  },
+  "德宏": {
+    "url": "https://dh.58.com/ershoufang/",
+    "province": ""
+  },
+  "普洱": {
+    "url": "https://pe.58.com/ershoufang/",
+    "province": ""
+  },
+  "保山": {
+    "url": "https://bs.58.com/ershoufang/",
+    "province": ""
+  },
+  "临沧": {
+    "url": "https://lincang.58.com/ershoufang/",
+    "province": ""
+  },
+  "迪庆": {
+    "url": "https://diqing.58.com/ershoufang/",
+    "province": ""
+  },
+  "怒江": {
+    "url": "https://nujiang.58.com/ershoufang/",
+    "province": ""
+  },
+  "弥勒": {
+    "url": "https://milexian.58.com/ershoufang/",
+    "province": ""
+  },
+  "安宁": {
+    "url": "https://anningshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "宣威": {
+    "url": "https://xuanwushi.58.com/ershoufang/",
+    "province": ""
+  },
+  "宁波": {
+    "url": "https://nb.58.com/ershoufang/",
+    "province": ""
+  },
+  "温州": {
+    "url": "https://wz.58.com/ershoufang/",
+    "province": ""
+  },
+  "嘉兴": {
+    "url": "https://jx.58.com/ershoufang/",
+    "province": ""
+  },
+  "台州": {
+    "url": "https://tz.58.com/ershoufang/",
+    "province": ""
+  },
+  "绍兴": {
+    "url": "https://sx.58.com/ershoufang/",
+    "province": ""
+  },
+  "湖州": {
+    "url": "https://huzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "丽水": {
+    "url": "https://lishui.58.com/ershoufang/",
+    "province": ""
+  },
+  "舟山": {
+    "url": "https://zhoushan.58.com/ershoufang/",
+    "province": ""
+  },
+  "乐清": {
+    "url": "https://yueqingcity.58.com/ershoufang/",
+    "province": ""
+  },
+  "瑞安": {
+    "url": "https://ruiancity.58.com/ershoufang/",
+    "province": ""
+  },
+  "余姚": {
+    "url": "https://yuyao.58.com/ershoufang/",
+    "province": ""
+  },
+  "象山": {
+    "url": "https://xiangshanxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "温岭": {
+    "url": "https://wenling.58.com/ershoufang/",
+    "province": ""
+  },
+  "桐乡": {
+    "url": "https://tongxiang.58.com/ershoufang/",
+    "province": ""
+  },
+  "慈溪": {
+    "url": "https://cixi.58.com/ershoufang/",
+    "province": ""
+  },
+  "长兴": {
+    "url": "https://changxing.58.com/ershoufang/",
+    "province": ""
+  },
+  "嘉善": {
+    "url": "https://jiashanx.58.com/ershoufang/",
+    "province": ""
+  },
+  "海宁": {
+    "url": "https://haining.58.com/ershoufang/",
+    "province": ""
+  },
+  "德清": {
+    "url": "https://deqing.58.com/ershoufang/",
+    "province": ""
+  },
+  "安吉": {
+    "url": "https://anji.58.com/ershoufang/",
+    "province": ""
+  },
+  "苍南": {
+    "url": "https://cangnanxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "临海": {
+    "url": "https://linhai.58.com/ershoufang/",
+    "province": ""
+  },
+  "玉环": {
+    "url": "https://yuhuan.58.com/ershoufang/",
+    "province": ""
+  },
+  "平湖": {
+    "url": "https://pinghushi.58.com/ershoufang/",
+    "province": ""
+  },
+  "海盐": {
+    "url": "https://haiyan.58.com/ershoufang/",
+    "province": ""
+  },
+  "嵊州": {
+    "url": "https://shengzhou.58.com/ershoufang/",
+    "province": ""
+  },
+  "新昌": {
+    "url": "https://xinchang.58.com/ershoufang/",
+    "province": ""
+  },
+  "江山": {
+    "url": "https://jiangshanshi.58.com/ershoufang/",
+    "province": ""
+  },
+  "平阳": {
+    "url": "https://pingyangxian.58.com/ershoufang/",
+    "province": ""
+  },
+  "中国香港": {
+    "url": "https://hk.58.com/ershoufang/",
+    "province": ""
+  },
+  "中国澳门": {
+    "url": "https://am.58.com/ershoufang/",
+    "province": ""
+  },
+  "中国台湾": {
+    "url": "https://tw.58.com/ershoufang/",
+    "province": ""
+  }
+}

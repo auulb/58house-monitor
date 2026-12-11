@@ -1,0 +1,81 @@
+{
+  "_说明": "启动前只修改 cities 数组；条目可写城市名、完整URL，或「城市名|完整URL」。",
+  "cities": [
+    "大庆"
+  ],
+  "filters": {
+    "path": "j4z1ra2",
+    "price_query": "prices=0_8&isPricesCustom=1"
+  },
+  "output": {
+    "filename_pattern": "58同城_二手房采集_{date}.xlsx",
+    "skip_no_year": true
+  },
+  "timing": {
+    "page_load_min_sec": 8,
+    "page_load_max_sec": 12,
+    "receive_timeout_sec": 35,
+    "between_cities_min_sec": 10,
+    "between_cities_max_sec": 18
+  },
+  "receiver_port": 8765,
+  "chrome_window_title": "Google Chrome",
+  "use_right_city": true,
+  "_use_right_city说明": "改为 true 时，run.py 改用 ConfigRightCity.json 里的城市地图；cities 留空也会自动启用。",
+  "use_multi_city": false,
+  "_use_multi_city说明": "改为 true 时，run.py 优先使用 ConfigMultiPageCity.json（搜索结果>50条的城市），并按页翻页采集。",
+  "get_city": {
+    "_说明": "GetCity.py 专用。city_limit=0 表示检查 city_map.json 全部城市；调试时可改小。",
+    "city_limit": 0,
+    "receiver_port": 8766,
+    "window_title": "WB_GETCITY",
+    "output": "ConfigRightCity.json",
+    "page_load_min_sec": 8,
+    "page_load_max_sec": 12,
+    "between_cities_min_sec": 10,
+    "between_cities_max_sec": 18,
+    "long_pause_every_n_cities": 8,
+    "long_pause_sec": 60
+  },
+  "get_multi_city": {
+    "_说明": "功能2.5。source=right_city 时零请求；source=city_map 时重新扫描，每城一次请求。",
+    "source": "right_city",
+    "rescan": false,
+    "threshold": 50,
+    "page_size": 60,
+    "city_limit": 0,
+    "receiver_port": 8767,
+    "window_title": "WB_MULTICITY",
+    "output": "ConfigMultiPageCity.json",
+    "page_load_min_sec": 8,
+    "page_load_max_sec": 12,
+    "between_cities_min_sec": 10,
+    "between_cities_max_sec": 18
+  },
+  "pagination": {
+    "_说明": "功能3。enabled=false 时每城只采第一页。stop_when_no_new=true 时本页全为已采集房源就停止翻页（默认 false：继续翻页，只在整页无房源时停）。",
+    "enabled": true,
+    "max_pages_per_city": 10,
+    "between_pages_min_sec": 10,
+    "between_pages_max_sec": 18,
+    "long_pause_every_requests": 8,
+    "long_pause_sec": 60,
+    "stop_when_no_new": false
+  },
+  "_反爬提醒": "默认单线程、每城一次请求、随机间隔、失败不重试；请勿把间隔改小或开重试。",
+  "anti_crawl": {
+    "concurrency": 1,
+    "max_retries_per_city": 0,
+    "retry_backoff_sec": 90,
+    "long_pause_every_n_cities": 8,
+    "long_pause_sec": 60,
+    "stop_on_captcha": true,
+    "captcha_keywords": [
+      "验证",
+      "验证码",
+      "安全验证",
+      "访问频繁"
+    ],
+    "startup_cooldown_sec": 0
+  }
+}

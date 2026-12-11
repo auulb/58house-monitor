@@ -1,0 +1,26 @@
+{
+  "_说明": "软件设置。也可在界面里修改并点「保存筛选设置」。",
+  "ui_filter": {
+    "price": "8万以下",
+    "price_min": "",
+    "price_max": "",
+    "decor": "精装修",
+    "property": "普通住宅",
+    "sort": "面积降序",
+    "use_custom_path": false,
+    "custom_path": ""
+  },
+  "paging_threshold": 50,
+  "scan_limit": 0,
+  "_scan_limit说明": "0=全部671城；调试时可改小。",
+  "schedule": {
+    "scan": {
+      "enabled": false,
+      "time": "09:00"
+    },
+    "monitor": {
+      "enabled": false,
+      "time": "10:00"
+    }
+  }
+}
