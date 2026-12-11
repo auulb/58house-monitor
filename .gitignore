@@ -1,4 +1,6 @@
 # 运行产物
+*.exe
+.release_notes.md
 *.xlsx
 *.xls
 *.db
